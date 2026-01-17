@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone 14 Pro - Apple</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #1d1d1f;
+            background-color: #f5f5f7;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Navigation */
+        .header {
+            background-color: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(20px);
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            height: 52px;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 100%;
+        }
+
+        .apple-logo {
+            font-size: 22px;
+            color: #f5f5f7;
+            font-weight: 300;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 40px;
+        }
+
+        .nav-links a {
+            color: #f5f5f7;
+            font-size: 14px;
+            font-weight: 400;
+            transition: opacity 0.3s;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        .nav-icons {
+            display: flex;
+            gap: 20px;
+            color: #f5f5f7;
+            font-size: 18px;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: #f5f5f7;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: #000;
+            color: #f5f5f7;
+            text-align: center;
+            padding-top: 70px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, #000 0%, #1a1a1a 100%);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            padding: 40px 20px;
+        }
+
+        .hero-title {
+            font-size: 56px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            letter-spacing: -0.5px;
+            background: linear-gradient(90deg, #fff, #aaa);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero-subtitle {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #f5f5f7;
+        }
+
+        .hero-description {
+            font-size: 21px;
+            font-weight: 400;
+            color: #a1a1a6;
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            border-radius: 980px;
+            font-size: 17px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-primary {
+            background-color: #0071e3;
+            color: white;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background-color: #0077ed;
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: #0071e3;
+            border: 1px solid #0071e3;
+        }
+
+        .btn-secondary:hover {
+            background-color: rgba(0, 113, 227, 0.1);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 100px 0;
+            background-color: #fff;
+        }
+
+        .section-title {
+            font-size: 40px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 60px;
+            letter-spacing: -0.5px;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 30px;
+            border-radius: 20px;
+            background-color: #f5f5f7;
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: #0071e3;
+        }
+
+        .feature-title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .feature-description {
+            color: #6e6e73;
+            font-size: 17px;
+        }
+
+        /* Color Selection */
+        .color-selection {
+            padding: 80px 0;
+            background-color: #fbfbfd;
+            text-align: center;
+        }
+
+        .color-title {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 30px;
+        }
+
+        .color-options {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .color-option {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: transform 0.3s;
+            border: 4px solid transparent;
+            position: relative;
+        }
+
+        .color-option:hover {
+            transform: scale(1.1);
+        }
+
+        .color-option.selected {
+            border-color: #0071e3;
+        }
+
+        .color-option[data-color="deep-purple"] {
+            background: linear-gradient(135deg, #3d235a, #6b5b95);
+        }
+
+        .color-option[data-color="gold"] {
+            background: linear-gradient(135deg, #f5e6b3, #d4af37);
+        }
+
+        .color-option[data-color="silver"] {
+            background: linear-gradient(135deg, #e8e8e8, #c0c0c0);
+        }
+
+        .color-option[data-color="space-black"] {
+            background: linear-gradient(135deg, #333, #000);
+        }
+
+        .color-label {
+            font-size: 17px;
+            font-weight: 500;
+            margin-top: 10px;
+            display: block;
+        }
+
+        /* Product Display */
+        .product-display {
+            position: relative;
+            height: 600px;
+            background: linear-gradient(to bottom, #f5f5f7, #fff);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-image {
+            max-width: 800px;
+            transition: transform 0.5s;
+            position: relative;
+            z-index: 2;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: auto;
+            filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.2));
+        }
+
+        /* Pricing Section */
+        .pricing {
+            padding: 80px 0;
+            background-color: #fff;
+            text-align: center;
+        }
+
+        .pricing-card {
+            background-color: #f5f5f7;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 500px;
+            margin: 0 auto;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .price {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #1d1d1f;
+        }
+
+        .price span {
+            font-size: 24px;
+            font-weight: 400;
+        }
+
+        .storage-options {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .storage-option {
+            padding: 12px 24px;
+            border: 1px solid #d2d2d7;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s;
+            background-color: white;
+        }
+
+        .storage-option:hover {
+            border-color: #0071e3;
+        }
+
+        .storage-option.selected {
+            background-color: #0071e3;
+            color: white;
+            border-color: #0071e3;
+        }
+
+        /* Newsletter Section */
+        .newsletter {
+            padding: 80px 0;
+            background-color: #000;
+            color: #f5f5f7;
+            text-align: center;
+        }
+
+        .newsletter-title {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .newsletter-description {
+            color: #a1a1a6;
+            font-size: 17px;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        .newsletter-form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            gap: 10px;
+        }
+
+        .form-input {
+            flex: 1;
+            padding: 15px 20px;
+            border-radius: 10px;
+            border: 1px solid #424245;
+            background-color: #1d1d1f;
+            color: #f5f5f7;
+            font-size: 16px;
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: #0071e3;
+        }
+
+        .form-submit {
+            padding: 15px 30px;
+            background-color: #0071e3;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .form-submit:hover {
+            background-color: #0077ed;
+        }
+
+        .form-message {
+            margin-top: 20px;
+            font-size: 16px;
+            min-height: 24px;
+        }
+
+        .success {
+            color: #30d158;
+        }
+
+        .error {
+            color: #ff453a;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #1d1d1f;
+            color: #86868b;
+            padding: 40px 0;
+            font-size: 14px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .footer-links a {
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #f5f5f7;
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.8);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background-color: #fff;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            position: relative;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: #86868b;
+        }
+
+        .modal-title {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .modal-text {
+            color: #6e6e73;
+            margin-bottom: 30px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero-title {
+                font-size: 40px;
+            }
+
+            .hero-subtitle {
+                font-size: 24px;
+            }
+
+            .hero-description {
+                font-size: 18px;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+
+            .product-display {
+                height: 400px;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .newsletter-form {
+                flex-direction: column;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 32px;
+            }
+
+            .hero-subtitle {
+                font-size: 20px;
+            }
+
+            .color-options {
+                gap: 15px;
+            }
+
+            .color-option {
+                width: 60px;
+                height: 60px;
+            }
+
+            .price {
+                font-size: 36px;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate {
+            animation: fadeIn 0.8s ease-out;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="apple-logo">
+                <i class="fab fa-apple"></i>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#">Store</a>
+                <a href="#">Mac</a>
+                <a href="#">iPad</a>
+                <a href="#">iPhone</a>
+                <a href="#">Watch</a>
+                <a href="#">AirPods</a>
+                <a href="#">TV & Home</a>
+                <a href="#">Only on Apple</a>
+                <a href="#">Accessories</a>
+                <a href="#">Support</a>
+            </nav>
+            
+            <div class="nav-icons">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <a href="#"><i class="fas fa-shopping-bag"></i></a>
+            </div>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content container animate">
+            <h1 class="hero-title">iPhone 14 Pro</h1>
+            <h2 class="hero-subtitle">Pro. Beyond.</h2>
+            <p class="hero-description">
+                Meet the most innovative iPhone yet. Featuring the groundbreaking 
+                48MP camera, Dynamic Island, and all-day battery life. Designed to 
+                empower everything you do.
+            </p>
+            <div class="hero-cta">
+                <button class="btn btn-primary" id="buyNowBtn">
+                    <i class="fas fa-shopping-bag"></i> Buy Now
+                </button>
+                <button class="btn btn-secondary" id="learnMoreBtn">
+                    <i class="fas fa-play-circle"></i> Learn More
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why iPhone 14 Pro</h2>
+            <div class="features-grid">
+                <div class="feature-card animate">
+                    <div class="feature-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3 class="feature-title">48MP Camera</h3>
+                    <p class="feature-description">
+                        Unprecedented detail and color accuracy with the new Pro camera system.
+                    </p>
+                </div>
+                
+                <div class="feature-card animate">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="feature-title">A16 Bionic</h3>
+                    <p class="feature-description">
+                        The fastest chip ever in a smartphone. Power everything you do.
+                    </p>
+                </div>
+                
+                <div class="feature-card animate">
+                    <div class="feature-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3 class="feature-title">Always-On Display</h3>
+                    <p class="feature-description">
+                        Your lock screen stays visible, so you don't have to tap it to stay in the know.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Color Selection -->
+    <section class="color-selection">
+        <div class="container">
+            <h2 class="color-title">Pick your favorite.</h2>
+            <div class="color-options">
+                <div class="color-option selected" data-color="deep-purple">
+                    <span class="color-label">Deep Purple</span>
+                </div>
+                <div class="color-option" data-color="gold">
+                    <span class="color-label">Gold</span>
+                </div>
+                <div class="color-option" data-color="silver">
+                    <span class="color-label">Silver</span>
+                </div>
+                <div class="color-option" data-color="space-black">
+                    <span class="color-label">Space Black</span>
+                </div>
+            </div>
+            
+            <div class="product-display">
+                <div class="product-image" id="productImage">
+                    <img src="https://www.apple.com/v/iphone-14-pro/a/images/overview/colors/deep_purple__coc7dj6lqueu_large.png" 
+                         alt="iPhone 14 Pro Deep Purple" id="phoneImage">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing">
+        <div class="container">
+            <div class="pricing-card animate">
+                <h2 class="section-title">Choose your model</h2>
+                <div class="price" id="priceDisplay">From $999<span>/mo</span></div>
+                
+                <div class="storage-options">
+                    <div class="storage-option selected" data-storage="128" data-price="999">
+                        128GB
+                    </div>
+                    <div class="storage-option" data-storage="256" data-price="1099">
+                        256GB
+                    </div>
+                    <div class="storage-option" data-storage="512" data-price="1299">
+                        512GB
+                    </div>
+                    <div class="storage-option" data-storage="1tb" data-price="1499">
+                        1TB
+                    </div>
+                </div>
+                
+                <button class="btn btn-primary" id="selectStorageBtn">
+                    <i class="fas fa-check"></i> Select Storage
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <h2 class="newsletter-title">Stay in the know</h2>
+            <p class="newsletter-description">
+                Get the latest Apple news, updates, and exclusive offers delivered straight to your inbox.
+            </p>
+            
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" class="form-input" placeholder="Your email address" required id="emailInput">
+                <button type="submit" class="form-submit">Subscribe</button>
+            </form>
+            
+            <div class="form-message" id="formMessage"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="copyright">
+                <p>Copyright © 2026 Apple Inc. All rights reserved.</p>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Sales Policy</a>
+                <a href="#">Legal</a>
+                <a href="#">Site Map</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="purchaseModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <h2 class="modal-title">Add to Bag</h2>
+            <p class="modal-text">
+                <span id="selectedColor">Deep Purple</span> iPhone 14 Pro 
+                <span id="selectedStorage">128GB</span> added to your bag.
+            </p>
+            <p class="modal-text" id="modalPrice">Total: $999</p>
+            <div class="modal-actions">
+                <button class="btn btn-primary" id="continueShoppingBtn">Continue Shopping</button>
+                <button class="btn btn-secondary" id="checkoutBtn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // DOM Elements
+        const buyNowBtn = document.getElementById('buyNowBtn');
+        const learnMoreBtn = document.getElementById('learnMoreBtn');
+        const colorOptions = document.querySelectorAll('.color-option');
+        const phoneImage = document.getElementById('phoneImage');
+        const storageOptions = document.querySelectorAll('.storage-option');
+        const priceDisplay = document.getElementById('priceDisplay');
+        const selectStorageBtn = document.getElementById('selectStorageBtn');
+        const newsletterForm = document.getElementById('newsletterForm');
+        const emailInput = document.getElementById('emailInput');
+        const formMessage = document.getElementById('formMessage');
+        const purchaseModal = document.getElementById('purchaseModal');
+        const modalClose = document.getElementById('modalClose');
+        const continueShoppingBtn = document.getElementById('continueShoppingBtn');
+        const checkoutBtn = document.getElementById('checkoutBtn');
+        const selectedColor = document.getElementById('selectedColor');
+        const selectedStorage = document.getElementById('selectedStorage');
+        const modalPrice = document.getElementById('modalPrice');
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+
+        // State
+        let currentColor = 'deep-purple';
+        let currentStorage = '128';
+        let currentPrice = 999;
+
+        // Color Selection
+        colorOptions.forEach(option => {
+            option.addEventListener('click', function() {
+                // Remove selected class from all options
+                colorOptions.forEach(opt => opt.classList.remove('selected'));
+                
+                // Add selected class to clicked option
+                this.classList.add('selected');
+                
+                // Update current color
+                currentColor = this.dataset.color;
+                
+                // Update phone image
+                const colorName = this.dataset.color.replace('-', '_');
+                phoneImage.src = `https://www.apple.com/v/iphone-14-pro/a/images/overview/colors/${colorName}__coc7dj6lqueu_large.png`;
+                phoneImage.alt = `iPhone 14 Pro ${this.querySelector('.color-label').textContent}`;
+                
+                // Update modal display
+                selectedColor.textContent = this.querySelector('.color-label').textContent;
+            });
+        });
+
+        // Storage Selection
+        storageOptions.forEach(option => {
+            option.addEventListener('click', function() {
+                // Remove selected class from all options
+                storageOptions.forEach(opt => opt.classList.remove('selected'));
+                
+                // Add selected class to clicked option
+                this.classList.add('selected');
+                
+                // Update current storage and price
+                currentStorage = this.dataset.storage;
+                currentPrice = parseInt(this.dataset.price);
+                
+                // Update price display
+                updatePriceDisplay();
+                
+                // Update modal display
+                selectedStorage.textContent = `${currentStorage}GB`;
+                modalPrice.textContent = `Total: $${currentPrice}`;
+            });
+        });
+
+        // Update price display
+        function updatePriceDisplay() {
+            priceDisplay.innerHTML = `From $${currentPrice}<span>/mo</span>`;
+        }
+
+        // Buy Now Button
+        buyNowBtn.addEventListener('click', function() {
+            purchaseModal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        });
+
+        // Learn More Button
+        learnMoreBtn.addEventListener('click', function() {
+            alert('Learn more about iPhone 14 Pro features and specifications.');
+        });
+
+        // Select Storage Button
+        selectStorageBtn.addEventListener('click', function() {
+            purchaseModal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        });
+
+        // Newsletter Form
+        newsletterForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const email = emailInput.value.trim();
+            
+            // Basic email validation
+            if (!email || !email.includes('@') || !email.includes('.')) {
+                showFormMessage('Please enter a valid email address.', 'error');
+                return;
+            }
+            
+            // Simulate API call
+            showFormMessage('Subscribing...', 'success');
+            
+            setTimeout(() => {
+                showFormMessage('Thank you for subscribing! You\'ll receive updates soon.', 'success');
+                emailInput.value = '';
+                
+                // Reset message after 5 seconds
+                setTimeout(() => {
+                    formMessage.textContent = '';
+                    formMessage.className = 'form-message';
+                }, 5000);
+            }, 1000);
+        });
+
+        // Show form message
+        function showFormMessage(message, type) {
+            formMessage.textContent = message;
+            formMessage.className = `form-message ${type}`;
+        }
+
+        // Modal Close
+        modalClose.addEventListener('click', function() {
+            purchaseModal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        });
+
+        // Continue Shopping Button
+        continueShoppingBtn.addEventListener('click', function() {
+            purchaseModal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+            alert('Your item has been added to the shopping bag.');
+        });
+
+        // Checkout Button
+        checkoutBtn.addEventListener('click', function() {
+            purchaseModal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+            alert(`Proceeding to checkout with ${selectedColor.textContent} iPhone 14 Pro ${selectedStorage.textContent} for $${currentPrice}`);
+        });
+
+        // Mobile Menu Toggle
+        mobileMenuBtn.addEventListener('click', function() {
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+            
+            // Change icon
+            const icon = this.querySelector('i');
+            if (navLinks.style.display === 'flex') {
+                icon.className = 'fas fa-times';
+                navLinks.style.flexDirection = 'column';
+                navLinks.style.position = 'absolute';
+                navLinks.style.top = '52px';
+                navLinks.style.left = '0';
+                navLinks.style.right = '0';
+                navLinks.style.backgroundColor = 'rgba(0, 0, 0, 0.95)';
+                navLinks.style.padding = '20px';
+                navLinks.style.gap = '20px';
+            } else {
+                icon.className = 'fas fa-bars';
+            }
+        });
+
+        // Close modal when clicking outside
+        window.addEventListener('click', function(e) {
+            if (e.target === purchaseModal) {
+                purchaseModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Animate elements on scroll
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.animate');
+            
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (elementTop < windowHeight - 100) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        }
+
+        // Initialize animations
+        document.querySelectorAll('.animate').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+        });
+
+        // Add scroll event listener
+        window.addEventListener('scroll', animateOnScroll);
+        
+        // Trigger initial animation check
+        animateOnScroll();
+
+        // Keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && purchaseModal.style.display === 'flex') {
+                purchaseModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Simulate product image hover effect
+        const productImage = document.querySelector('.product-image');
+        productImage.addEventListener('mousemove', function(e) {
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            
+            this.style.transform = `perspective(1000px) rotateY(${x * 10 - 5}deg) rotateX(${y * -10 + 5}deg)`;
+        });
+
+        productImage.addEventListener('mouseleave', function() {
+            this.style.transform = 'perspective(1000px) rotateY(0) rotateX(0)';
+        });
+    </script>
+</body>
+</html>
